@@ -51,3 +51,7 @@ Thumbs.db
 
 # Mockups de brainstorming (locales, no se versionan)
 .superpowers/
+
+# Cloudflare / OpenNext (build y estado local)
+.open-next/
+.wrangler/
