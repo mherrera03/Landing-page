@@ -1,7 +1,7 @@
 # UGB Plus — Landing + Panel Admin
 
 ![Versión](https://img.shields.io/badge/versión-0.9.1-c471ed)
-![Estado](https://img.shields.io/badge/estado-prueba-12c2e9)
+![Estado](https://img.shields.io/badge/estado-entregado-0f7b53)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
@@ -9,8 +9,19 @@
 
 Landing page de **UGB Plus · Formación Continua** (Universidad Gerardo Barrios), administrable desde un panel propio.
 
-> ⚠️ Proyecto en etapa de **prueba**: todavía no está en producción. Las cifras de la portada las
-> dio el cliente y son reales; los cursos que trae la base recién creada sí son de ejemplo.
+> **Estado:** el sistema está terminado y entregado a la unidad de Formación Continua. Falta
+> publicarlo en internet con su dominio definitivo; el procedimiento está documentado. Las cifras
+> de la portada las dio el cliente y son reales; los cursos que trae una base recién creada son de
+> ejemplo y se reemplazan desde el panel.
+
+## Documentación
+
+| Documento | Para quién |
+|---|---|
+| [Manual técnico](docs/Manual-tecnico-UGB-Plus.docx) | Quien mantenga o amplíe el sistema: arquitectura, instalación, base de datos, seguridad y despliegue |
+| [Manual de usuario](docs/) | El personal de la unidad: cómo se usa cada sección del panel |
+| [Guía de despliegue](docs/despliegue-vercel.md) | Publicar el sitio en Vercel con Turso |
+| [Documentos de diseño](docs/diseno/) | Las decisiones técnicas de las últimas funciones, con sus alternativas |
 
 ## Índice
 - [Tecnologías](#tecnologías)
