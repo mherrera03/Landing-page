@@ -19,7 +19,7 @@ Landing page de **UGB Plus · Formación Continua** (Universidad Gerardo Barrios
 | Documento | Para quién |
 |---|---|
 | [Manual técnico](docs/Manual-tecnico-UGB-Plus.docx) | Quien mantenga o amplíe el sistema: arquitectura, instalación, base de datos, seguridad y despliegue |
-| [Manual de usuario](docs/) | El personal de la unidad: cómo se usa cada sección del panel |
+| [Manual de usuario](docs/Manual-de-usuario-UGB-Plus.pdf) | El personal de la unidad: cómo se usa cada sección del panel |
 | [Guía de despliegue](docs/despliegue-vercel.md) | Publicar el sitio en Vercel con Turso |
 | [Documentos de diseño](docs/diseno/) | Las decisiones técnicas de las últimas funciones, con sus alternativas |
 
